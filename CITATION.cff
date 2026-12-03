@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this versioned computational artifact alongside the associated paper."
+type: software
+title: "Cellular Automata on Network Topologies: Simulation Code and Data"
+authors:
+  - family-names: "Adefemi"
+    given-names: "Temitayo"
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/temitayoadefemi/cellular-automata-network-topologies"
+url: "https://github.com/temitayoadefemi/cellular-automata-network-topologies/releases/tag/v1.0.0"
+keywords:
+  - cellular automata
+  - load balancing
+  - distributed systems
+  - reproducibility

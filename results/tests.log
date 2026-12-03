@@ -1,0 +1,14 @@
+test_broadcast_matches_independent_bfs (__main__.ModelChecks.test_broadcast_matches_independent_bfs) ... ok
+test_fixed_point_need_not_be_consensus (__main__.ModelChecks.test_fixed_point_need_not_be_consensus) ... ok
+test_fluid_fourier_mode_and_mass (__main__.ModelChecks.test_fluid_fourier_mode_and_mass) ... ok
+test_global_normalized_dispatch_respects_capacity (__main__.ModelChecks.test_global_normalized_dispatch_respects_capacity) ... ok
+test_invariants_and_terminal_edges (__main__.ModelChecks.test_invariants_and_terminal_edges) ... ok
+test_partition_covers_exactly_torus (__main__.ModelChecks.test_partition_covers_exactly_torus) ... ok
+test_rule_tables_and_majority (__main__.ModelChecks.test_rule_tables_and_majority) ... ok
+test_snake_token_cycle_is_local (__main__.ModelChecks.test_snake_token_cycle_is_local) ... ok
+test_vectorized_matches_scalar_reference (__main__.ModelChecks.test_vectorized_matches_scalar_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.067s
+
+OK
